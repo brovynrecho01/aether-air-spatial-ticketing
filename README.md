@@ -1,5 +1,7 @@
 # Aether Air — 3D Spatial Flight Ticketing Platform
 
+**Live Demo:** [https://aether-air-spatial-ticketing.vercel.app](https://aether-air-spatial-ticketing.vercel.app)
+
 **Aether Air** is a real-time 60 FPS 3D spatial flight ticketing web application built with Next.js, Three.js, and React Three Fiber. It replaces static 2D airline seat grids with an interactive 3D cabin inspection workflow: passengers cruise alongside an A350-inspired custom yellow-and-navy wide-body aircraft at 35,000 ft, scroll through a smooth fuselage cutaway into a live cabin map, step directly into a 360° First-Person Seat POV to verify window alignment, wing clearance, and legroom, and complete checkout with an instant downloadable PDF boarding pass.
 
 ### 4-Tier Cabin Architecture (74 Live Seats)
