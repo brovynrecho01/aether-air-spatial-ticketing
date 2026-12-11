@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #050b18;
+  --foreground: #f8fafc;
+  --avionics-surface: #070b14;
+  --avionics-elevated: #0c1220;
+  --avionics-hairline: rgba(255, 255, 255, 0.15);
+  --avionics-ink: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-avionics-surface: var(--avionics-surface);
+  --color-avionics-elevated: var(--avionics-elevated);
+  --font-sans: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  background-color: #050b18;
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050b18;
+  color: var(--foreground);
+  overflow-x: hidden;
+  font-family: var(--font-plus-jakarta-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Precision Avionics / Swiss Editorial Structural Utilities */
+@layer components {
+  .avionics-panel {
+    @apply rounded-none border border-white/15 bg-[#070B14]/90;
+  }
+
+  .avionics-panel-solid {
+    @apply rounded-none border border-white/15 bg-[#070B14];
+  }
+
+  .avionics-btn-primary {
+    @apply rounded-none bg-[#F8FAFC] font-mono text-xs font-semibold tracking-widest text-[#070B14] uppercase transition-colors hover:bg-neutral-200;
+  }
+
+  .avionics-btn-secondary {
+    @apply rounded-none border border-white/15 bg-[#070B14]/90 font-mono text-xs font-medium tracking-widest text-[#F8FAFC] uppercase transition-colors hover:border-white/40 hover:bg-[#111827];
+  }
+
+  .avionics-mono {
+    @apply font-mono tabular-nums;
+  }
+}
+
+/* Minimal high-contrast architectural scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050b18;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.42);
+}
